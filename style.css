@@ -72,16 +72,30 @@ main{
     gap: 40px;
 }
 
+.logo {
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    align-items: center;
+    color: white;
+    font-weight: 600;
+    font-size: var(--font-size-lg);
+    justify-content: center;
+}
+
+.logo svg{
+    width:32px;
+}
+
 .sidebar ul{
     display: flex;
     flex-direction: column;
-    gap:5px;
 
 }
 .sidebar ul li{
-    font-size: var(--font-size-lg);
+    font-size: var(--font-size-base);
     color: white;
-    font-weight: 500;
+    font-weight: 400;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -99,10 +113,64 @@ main{
 ul li svg {
     width: 24px;
 }
+
+.logout{
+    margin-top: auto;
+}
+
 .header{
     display: flex;
     flex-direction: column;
     padding: var(--spacing-md) var(--spacing-xl);
+    gap: var(--spacing-lg);
+    box-shadow:2px 2px 2px 2px rgb(0 0 0 / 3%);
+    z-index: 1;
+}
+.top-side{
+    display: flex;
+    flex-direction: row;
+    gap:100px;
+}
+
+.searchbar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:var(--spacing-md);
+    flex: 1;
+}
+
+.searchbar input{
+    background-color: var(--bg-color);
+    border: none;
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: 48px;
+
+}
+
+.searchbar input:focus{
+    outline: none;
+
+}
+
+.searchbar svg{
+    width:32px;
+}
+
+.searchbar svg path{
+    fill: var(--secondary-color)
+}
+
+.right-menu{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+}
+
+.right-menu img{
+    width: 48px;
 }
 
 .buttons {
@@ -111,7 +179,7 @@ ul li svg {
     gap:15px;
 }
 
-.buttons button{
+button{
     font-size: 0.875rem;
     padding: var(--padding-button);
     border-radius: 45px;
@@ -122,12 +190,18 @@ ul li svg {
     font-weight: 500;
     min-width: 5rem;
     box-shadow: var(--drop-shadow);
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px); /* Monte de 2px */
 }
 
 .message{
     display: flex;
     flex-direction: row;
     align-items: center;
+    gap:15px;
 }
 
 svg path, circle {
@@ -137,6 +211,11 @@ svg path, circle {
 
 #avatar{
     width: 62px;
+}
+
+.username-greeting{
+    font-size: var(--font-size-xl);
+    font-weight: 600;
 }
 
 .welcome{
@@ -169,6 +248,7 @@ svg path, circle {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap:var(--spacing-lg);
+    grid-auto-rows:200px;
 }
 
 .card {
@@ -180,7 +260,7 @@ svg path, circle {
     border-radius: var(--border-radius-base);
     border-left: 4px solid var(--primary-color);
     gap: var(--spacing-sm);
-    box-shadow: var(--drop-shadow)
+    box-shadow: var(--drop-shadow);
 }
 
 .card p{
@@ -222,8 +302,8 @@ svg path, circle {
     flex-direction: column;
     background-color: white;
     border-radius: var(--border-radius-base);
-    padding: var(--spacing-md) var(--spacing-lg) var(--spacing-md);
-    gap: 10px;
+    padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-lg);
+    gap: 20px;
     box-shadow: var(--drop-shadow);
 }
 
